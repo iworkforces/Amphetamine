@@ -237,7 +237,7 @@ Dependency rule: **domain** and **application** must not import `electron` or pr
 | Language | TypeScript `^6.0.3` (strict sticky flags; ESM source → CJS main/preload) |
 | Architecture | Clean Architecture Lite (`domain` → `application` → `infrastructure` / presentation) |
 | Build | Rslib (main + preload), Rsbuild (renderer); parallel production via `scripts/build-production.ts` |
-| Package manager | Bun 1.4.4 (`engines`: Bun ≥ 1.3.14, Node `>=26 <27`) |
+| Package manager | Bun 1.5.0 (`engines`: Bun ≥ 1.3.14, Node `>=26 <27`) |
 | Test | Vitest `^4.1.10` workspace — **56** files, **640** tests |
 | Lint / format | ESLint 10 flat + Prettier 3 |
 | UI | Vanilla TypeScript (no UI framework) |
